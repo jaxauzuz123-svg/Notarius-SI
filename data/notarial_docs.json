@@ -1,0 +1,43 @@
+{
+  "avto_ishonchnoma": {
+    "title": "Avtotransport vositasiga ishonchnoma",
+    "documents": [
+      "Mulkdorning pasporti yoki ID-kartasi",
+      "Ishonchli vakilning pasporti/ID-kartasi ma'lumotlari",
+      "Avtomobilning texnik pasporti (ro'yxatdan o'tkazish guvohnomasi)",
+      "Yaqin qarindoshlikni tasdiqlovchi hujjat (agar chegirma qo'llanilsa: nikoh/tug'ilganlik guvohnomasi)"
+    ],
+    "legal_basis": "O'zbekiston Respublikasi 'Davlat boji to'g'risida'gi Qonuni"
+  },
+  "uy_joy_oldi_sotdi": {
+    "title": "Ko'chmas mulk (uy-joy) oldi-sotdi shartnomasi",
+    "documents": [
+      "Sotuvchi va xaridorning pasporti yoki ID-kartasi",
+      "Kadastr pasporti va mulk huquqi davlat ro'yxatidan o'tkazilganligi haqida ko'chirma",
+      "Turmush o'rtog'ining notarial tasdiqlangan roziligi (agar mulk nikoh davrida olingan bo'lsa)",
+      "Doimiy ro'yxatda turgan shaxslar (propiska) haqida ma'lumotnoma",
+      "Kommunal xizmatlar va soliqdan qarzdorlik yo'qligi haqida ma'lumot (avtomatik tekshiriladi)"
+    ],
+    "legal_basis": "O'zbekiston Respublikasi Fuqarolik kodeksi va 'Notariat to'g'risida'gi Qonun"
+  },
+  "hadya": {
+    "title": "Ko'chmas mulk hadya shartnomasi",
+    "documents": [
+      "Hadya qiluvchi va hadya oluvchining pasporti/ID-kartasi",
+      "Kadastr hujjatlari",
+      "Yaqin qarindoshlikni tasdiqlovchi hujjatlar (soliq imtiyozi uchun)",
+      "Turmush o'rtog'ining roziligi (zarur hollarda)"
+    ],
+    "legal_basis": "O'zbekiston Respublikasi Soliq kodeksi (378-modda) va Fuqarolik kodeksi"
+  },
+  "meros": {
+    "title": "Merosga bo'lgan huquq to'g'risida guvohnoma",
+    "documents": [
+      "Meros qoldiruvchining o'lim haqidagi guvohnomasi",
+      "Merosxo'rlarning pasporti va qarindoshlikni tasdiqlovchi hujjatlar",
+      "Meros mulkiga oid hujjatlar (kadastr, texnik pasport, bank hisobvarag'i)",
+      "Vasiyatnoma (agar mavjud bo'lsa)"
+    ],
+    "legal_basis": "O'zbekiston Respublikasi Fuqarolik kodeksi (V bo'lim — Vorislik huquqi)"
+  }
+}
